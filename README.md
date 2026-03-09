@@ -51,12 +51,4 @@ This repository is organized into three distinct folders corresponding to the de
     * **Packet Size:** Jumbo frame support enabled in software buffers.
 
 ---
-
-## 🚀 Getting Started
-
-### Prerequisites
-* **Hardware:** ALINX AXU2CG (or compatible Zynq UltraScale+ board).
-* **Network:** Ethernet cable connecting the board directly to a PC (Static IP subnet `192.168.1.x`).
-* **Software:** Xilinx Vitis / Vivado 2020.x.
-
      

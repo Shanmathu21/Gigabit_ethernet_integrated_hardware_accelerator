@@ -45,13 +45,6 @@ DDR ─► axi_dma_0 (MM2S) ── List A ──┘
 4. Start DMA 0 S2MM (result) → DMA 1 MM2S (List B) → DMA 0 MM2S (List A).
 5. Poll until not busy, then `Xil_DCacheInvalidateRange` and check the results.
 
-## Challenges and fixes
-
-| Issue | Root cause | Fix |
-|---|---|---|
-| Driver reported the DMA was in "SG Mode" | Scatter-Gather was enabled by default in Vivado, but the driver uses SimpleTransfer | Unchecked **Enable Scatter Gather Engine** on both DMAs |
-| "Exit breakpoint of FSBL not hit" | FSBL hung during initialization | Disabled **Use FSBL flow for initialization**; initialized via `psu_init.tcl` over JTAG |
-| `[BD 41-1699] No ports found` | `axis_adder.v` was added to the BD before it was saved | Saved the file with correct ports, then ran **Refresh Hierarchy** |
 
 ## Result
 

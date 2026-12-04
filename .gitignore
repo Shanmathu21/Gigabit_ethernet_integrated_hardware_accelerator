@@ -1,0 +1,29 @@
+# ---- Vivado generated output (rebuild from .xpr / design_1.tcl) ----
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
+webtalk*
+
+# ---- Vitis workspace output ----
+.metadata/
+**/Debug/
+**/Release/
+*.elf
+_ide/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+
+# ---- OS / editor ----
+Thumbs.db
+.DS_Store
+.vscode/
